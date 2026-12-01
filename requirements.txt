@@ -1,0 +1,7 @@
+pillow
+pillow-heif
+pymupdf
+pdf2docx
+pywin32
+tkinterdnd2
+psutil

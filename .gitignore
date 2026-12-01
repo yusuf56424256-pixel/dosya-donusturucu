@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+Taşınabilir/
+surum/
+build/
+dist/
+*.spec
